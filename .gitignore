@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Build artefacts from running the suites on submissions
+*.o
+prog
+
+# VPL harness output
+vpl_execution
+_da2_report.tmp
+
+# Editor / OS junk
+*:Zone.Identifier
+.DS_Store
