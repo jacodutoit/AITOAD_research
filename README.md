@@ -47,6 +47,7 @@ and share the `framework/` package.
 ```
 AITOAD_research/
 ├── da1_test_suite/     # DA1: standalone test scripts + VPL harness
+|   ├── docs            #   artefact documents created during the AITOAD process
 │   ├── ts_*.py         #   one concern per script (JSON to stdout)
 │   ├── vpl_common.py   #   test vectors V1–V8 (single source of truth)
 │   ├── vpl_report.py   #   aggregation, 40% cap, VPL output
